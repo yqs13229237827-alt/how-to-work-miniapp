@@ -1,0 +1,122 @@
+.runner-progress {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.runner-progress__track {
+  flex: 1;
+  height: 14rpx;
+  border-radius: 999rpx;
+  background: #eaecf7;
+  overflow: hidden;
+}
+
+.runner-progress__bar {
+  height: 100%;
+  border-radius: 999rpx;
+  background: linear-gradient(90deg, #7b61ff 0%, #a89cff 100%);
+}
+
+.runner-progress__meta,
+.runner-question__caption,
+.runner-question__title,
+.runner-option__prefix,
+.runner-option__text,
+.runner-option__emoji {
+  display: block;
+}
+
+.runner-progress__meta {
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.runner-question {
+  padding: 30rpx;
+  border-radius: 32rpx;
+  background: #ffffff;
+  box-shadow: 0 18rpx 48rpx rgba(18, 35, 96, 0.08);
+}
+
+.runner-question__caption {
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.runner-question__title {
+  margin-top: 16rpx;
+  font-size: 42rpx;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #1e2235;
+}
+
+.runner-options {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.runner-option {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 26rpx;
+  border: 2rpx solid #e8eaf6;
+  border-radius: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 18rpx 48rpx rgba(18, 35, 96, 0.08);
+}
+
+.runner-option--active {
+  border-color: #7b61ff;
+  background: #f3f0ff;
+}
+
+.runner-option__prefix {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #1e2235;
+}
+
+.runner-option__body {
+  flex: 1;
+}
+
+.runner-option__text {
+  font-size: 26rpx;
+  line-height: 1.5;
+  color: #434862;
+  white-space: normal;
+}
+
+.runner-option__emoji {
+  font-size: 48rpx;
+}
+
+.runner-actions {
+  display: flex;
+  gap: 18rpx;
+}
+
+.runner-actions__ghost,
+.runner-actions__primary {
+  flex: 1;
+  height: 78rpx;
+  border-radius: 999rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  line-height: 78rpx;
+}
+
+.runner-actions__ghost {
+  background: #ffffff;
+  color: #1e2235;
+  border: 2rpx solid #e5e7f2;
+}
+
+.runner-actions__primary {
+  background: #7b61ff;
+  color: #ffffff;
+}

@@ -1,0 +1,7 @@
+export default {
+  env: {
+    NODE_ENV: '"production"',
+    TARO_APP_API_BASE_URL: JSON.stringify(process.env.TARO_APP_API_BASE_URL || 'http://192.168.60.41:3001/api'),
+  },
+  defineConstants: {},
+}

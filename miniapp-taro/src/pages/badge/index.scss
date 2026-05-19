@@ -1,0 +1,119 @@
+.badge-hero {
+  padding: 34rpx;
+  border-radius: 36rpx;
+  background: linear-gradient(145deg, #394ccb 0%, #182a81 55%, #0d1b59 100%);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 24rpx 60rpx rgba(17, 34, 98, 0.2);
+}
+
+.badge-hero__caption,
+.badge-hero__title,
+.badge-hero__desc,
+.badge-panel__label,
+.badge-panel__value,
+.badge-chip {
+  display: block;
+}
+
+.badge-hero__caption {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.badge-hero__title {
+  margin-top: 16rpx;
+  font-size: 48rpx;
+  font-weight: 700;
+}
+
+.badge-hero__desc {
+  margin-top: 14rpx;
+  font-size: 24rpx;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.badge-hero__medal {
+  margin: 28rpx auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 220rpx;
+  height: 220rpx;
+  border-radius: 999rpx;
+  background: radial-gradient(circle, #ffde73 0%, #f6b93b 40%, #6d4af7 75%);
+  font-size: 96rpx;
+}
+
+.badge-panel {
+  padding: 28rpx;
+  border-radius: 32rpx;
+  background: #ffffff;
+  box-shadow: 0 18rpx 48rpx rgba(18, 35, 96, 0.08);
+}
+
+.badge-panel__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+}
+
+.badge-panel__label {
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.badge-panel__value {
+  margin-top: 10rpx;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #1e2235;
+}
+
+.badge-chip {
+  padding: 12rpx 18rpx;
+  border-radius: 999rpx;
+  background: #edf2ff;
+  color: #2746cf;
+  font-size: 22rpx;
+}
+
+.badge-chip--dark {
+  background: #f3f0ff;
+  color: #5f46db;
+}
+
+.badge-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 20rpx;
+}
+
+.badge-actions {
+  display: flex;
+  gap: 18rpx;
+}
+
+.badge-actions__ghost,
+.badge-actions__primary {
+  flex: 1;
+  height: 78rpx;
+  border-radius: 999rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  line-height: 78rpx;
+}
+
+.badge-actions__ghost {
+  background: #ffffff;
+  color: #1e2235;
+  border: 2rpx solid #e5e7f2;
+}
+
+.badge-actions__primary {
+  background: #7b61ff;
+  color: #ffffff;
+}

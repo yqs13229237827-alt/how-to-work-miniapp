@@ -1,0 +1,24 @@
+page {
+  min-height: 100%;
+  background: #f4f7fb;
+  color: #1e2235;
+  font-size: 28px;
+}
+
+view,
+text,
+button,
+scroll-view {
+  box-sizing: border-box;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  line-height: 1;
+}
+
+button::after {
+  border: 0;
+}

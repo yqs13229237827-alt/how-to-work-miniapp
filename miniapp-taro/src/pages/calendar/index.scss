@@ -1,0 +1,191 @@
+.calendar-top-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16rpx;
+}
+
+.calendar-metric,
+.section-card,
+.calendar-day,
+.timeline-card,
+.timeline-card__suggestion {
+  border-radius: 28rpx;
+}
+
+.calendar-metric {
+  padding: 24rpx;
+  background: #ffffff;
+  box-shadow: 0 18rpx 48rpx rgba(18, 35, 96, 0.08);
+}
+
+.calendar-metric--dark {
+  background: linear-gradient(145deg, #394ccb 0%, #182a81 55%, #0d1b59 100%);
+}
+
+.calendar-metric__label,
+.calendar-metric__value,
+.section-card__title,
+.section-card__extra,
+.calendar-day__date,
+.calendar-day__score,
+.calendar-day__tag,
+.timeline-card__title,
+.timeline-card__meta,
+.timeline-card__score,
+.timeline-chip,
+.timeline-card__desc,
+.timeline-card__suggestion-title,
+.timeline-card__suggestion-desc {
+  display: block;
+}
+
+.calendar-metric__label {
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.calendar-metric--dark .calendar-metric__label {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.calendar-metric__value {
+  margin-top: 10rpx;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.calendar-metric__value--dark {
+  color: #1e2235;
+}
+
+.calendar-metric__value--small {
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.section-card {
+  padding: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 18rpx 48rpx rgba(18, 35, 96, 0.08);
+}
+
+.section-card__header,
+.timeline-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.section-card__title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1e2235;
+}
+
+.section-card__extra {
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16rpx;
+  margin-top: 20rpx;
+}
+
+.calendar-day {
+  padding: 16rpx 10rpx;
+  background: #f7f9fd;
+  text-align: center;
+}
+
+.calendar-day__date {
+  font-size: 20rpx;
+  color: #8a90a8;
+}
+
+.calendar-day__score {
+  margin-top: 10rpx;
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #1e2235;
+}
+
+.calendar-day__tag {
+  margin-top: 8rpx;
+  font-size: 18rpx;
+  line-height: 1.4;
+  color: #7b61ff;
+}
+
+.timeline-card {
+  margin-top: 18rpx;
+  padding: 24rpx;
+  background: #f7f9fd;
+}
+
+.timeline-card__title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #1e2235;
+}
+
+.timeline-card__meta {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8a90a8;
+}
+
+.timeline-card__score {
+  font-size: 24rpx;
+  color: #2746cf;
+}
+
+.timeline-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+  margin-top: 18rpx;
+}
+
+.timeline-chip {
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background: #edf2ff;
+  color: #2746cf;
+  font-size: 22rpx;
+}
+
+.timeline-chip--warning {
+  background: #fff1de;
+  color: #f39a2d;
+}
+
+.timeline-card__desc {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #69708a;
+}
+
+.timeline-card__suggestion {
+  margin-top: 16rpx;
+  padding: 20rpx;
+  background: #ffffff;
+}
+
+.timeline-card__suggestion-title {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #1e2235;
+}
+
+.timeline-card__suggestion-desc {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #69708a;
+}
