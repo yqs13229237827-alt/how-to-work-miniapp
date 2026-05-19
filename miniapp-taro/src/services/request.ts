@@ -1,7 +1,10 @@
 import Taro from '@tarojs/taro'
 import type { ApiEnvelope } from '@/types/content'
 
-const DEFAULT_API_BASE_URL = 'http://192.168.60.41:3001/api'
+const DEFAULT_API_BASE_URL =
+  process.env.NODE_ENV === 'production'
+    ? 'https://api.novaluxaistudio.cn/api'
+    : 'http://192.168.60.41:3001/api'
 const rawApiBaseUrl = (process.env.TARO_APP_API_BASE_URL || '').trim()
 const configuredApiBaseUrl =
   rawApiBaseUrl && !rawApiBaseUrl.includes('example.com') ? rawApiBaseUrl : DEFAULT_API_BASE_URL
@@ -9,9 +12,9 @@ const API_BASE_URL_CANDIDATES = Array.from(
   new Set([
     configuredApiBaseUrl.replace(/\/$/, ''),
     DEFAULT_API_BASE_URL.replace(/\/$/, ''),
-    'http://192.168.60.41:3001/api',
-    'http://localhost:3001/api',
-    'http://127.0.0.1:3001/api',
+    ...(process.env.NODE_ENV === 'production'
+      ? []
+      : ['http://192.168.60.41:3001/api', 'http://localhost:3001/api', 'http://127.0.0.1:3001/api']),
   ]),
 )
 
